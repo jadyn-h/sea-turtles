@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    padding: 0 22rem 0 22rem;
+    color: #ffffff;
+    background: linear-gradient(#023E8A, #0077B6);
+    font-family: "Joanna", Georgia, serif;
+}
+
+h1{
+    color: white;
+    font-size: 2.5rem;
+}
+.hero {
+    padding: 3rem 1rem 1rem;
+    text-align: center;
+}
+
+main {
+    max-width: 32rem;
+    margin: 0, auto;
+    padding: 0 1rem 4rem;
+}
+
+button {
+    font: inherit;
+    color: #CAF0F8;
+    background: #023E8A;
+    border: none;
+    border-radius: 25px;
+    padding: 0.75rem 1.5rem;
+    cursor: pointer;
+    transition: background 150ms ease, transform 150ms ease;
+}
+button:hover {
+    background: #03045E;
+    transform: scale(1.05);
+}
+.note {
+    color: gray;
+}
+.ocean-hide {
+    border: 8px solid #CAF0F8;
+    background: #ffffff;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.25rem;
+}
+.front-scene {
+    border-radius: 5px;
+    width: 450px;
+}
+
+#message {
+    font-style: italic;
+}
+@keyframes shake{
+    0%, 100% {transform: translateX(0) rotate(0deg); }
+    20% {transform: translateX(-0.6rem) rotate(-4deg);}
+    40% {transform: translateX(0.6rem) rotate(4deg);}
+    60% {transform: translateX(-0.4rem) rotate(-2deg);}
+    80% {transform: translateX(0.4rem) rotate(2deg);}
+}
+
+.ocean.shaking {
+    animation: shake 600ms ease;
+}
