@@ -7,6 +7,9 @@ const messages = [
     "look what the catfish dragged in >-<",
     "hi tide!",
     "ooh hi!",
+    "seaweed salutations!",
+    "greetings guppy!",
+    "aloha! <3"
 
 ];
 
