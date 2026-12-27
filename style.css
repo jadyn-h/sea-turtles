@@ -54,13 +54,14 @@ button:hover {
 
 #message {
     font-style: italic;
+    color: black;
 }
 @keyframes shake{
     0%, 100% {transform: translateX(0) rotate(0deg); }
-    20% {transform: translateX(-0.6rem) rotate(-4deg);}
-    40% {transform: translateX(0.6rem) rotate(4deg);}
-    60% {transform: translateX(-0.4rem) rotate(-2deg);}
-    80% {transform: translateX(0.4rem) rotate(2deg);}
+    20% {transform: translateX(-0.6rem) rotate(-4deg); }
+    40% {transform: translateX(0.6rem) rotate(4deg); }
+    60% {transform: translateX(-0.4rem) rotate(-2deg); }
+    80% {transform: translateX(0.4rem) rotate(2deg); }
 }
 
 .ocean.shaking {
